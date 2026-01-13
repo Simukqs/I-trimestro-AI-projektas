@@ -1,1 +1,0 @@
-# I-trimestro-AI-projektas
